@@ -29386,6 +29386,7 @@ featured.offer.xmas25r4.title=¡RARO Bolso Gatito!
 featured.offer.xmas25rarecrack1.title=RARO Caja Habubu
 featured.offer.xmas25sc.title=NUEVO: ¡ítems de Moneda de Temporada!
 featured.offer.xmas25seasoncloth.title=DE VUELTA: ¡ropa de temporada!
+featured.offer.xmas26bottle.title=NUEVO: ¡Descorchando Botellas!
 featured.offer.xmas26bundle.title=¡NUEVO Lote Feria Navideña!
 featured.offer.xmas26cf.title=Sakura Dorado Furni Créditos
 featured.offer.xmas26ducket.title=¡NUEVOS ítems de la línea Ducket!
